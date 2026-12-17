@@ -7,10 +7,10 @@ if (text.toLowerCase() == "yes"){
     likes++;
     p.textContent = "L: " + likes + ", DL: " + dislikes;
 }
-else if (text.toLowerCase == "no"){
+else if (text.toLowerCase() == "no"){
     dislikes++;
     p.textContent = "L: " + likes + ", DL: " + dislikes;
 }else{
-    console.log("ERROR! ARGUMENT " + text.toUpperCase + "NOT EXCEPTED!";)
+    console.log("ERROR! ARGUMENT " + text.toUpperCase() + "NOT EXCEPTED!");
 }
 
